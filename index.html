@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple, clean, and modern real-time Word and Character Counter tool. Mobile-responsive design with extra text analysis metrics.">
+    <title>Heroic Word Counter - Modern Text Analysis Tool</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) for premium visual cues -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <h1>Heroic Counter</h1>
+            </div>
+            <p class="subtitle">Analyze your writing in real-time with speed and precision.</p>
+        </header>
+
+        <!-- Main Card -->
+        <main class="main-card">
+            <!-- Text Input Area -->
+            <div class="input-container">
+                <textarea id="text-input" placeholder="Start typing, or paste your copy here..." autofocus></textarea>
+                
+                <!-- Utility floating actions -->
+                <div class="floating-actions">
+                    <button id="copy-btn" class="action-btn" title="Copy Text">
+                        <i data-lucide="copy" class="btn-icon"></i>
+                        <span>Copy</span>
+                    </button>
+                    <button id="clear-btn" class="action-btn action-btn-danger" title="Clear Text">
+                        <i data-lucide="trash-2" class="btn-icon"></i>
+                        <span>Clear</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <section class="stats-grid">
+                <!-- Word Count -->
+                <div class="stat-card highlighted">
+                    <div class="stat-icon-wrapper">
+                        <i data-lucide="align-left"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Words</span>
+                        <span id="word-count" class="stat-value">0</span>
+                    </div>
+                </div>
+
+                <!-- Character Count -->
+                <div class="stat-card highlighted">
+                    <div class="stat-icon-wrapper">
+                        <i data-lucide="hash"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Characters</span>
+                        <span id="char-count" class="stat-value">0</span>
+                    </div>
+                </div>
+
+                <!-- Sentence Count -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper">
+                        <i data-lucide="wrap-text"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Sentences</span>
+                        <span id="sentence-count" class="stat-value">0</span>
+                    </div>
+                </div>
+
+                <!-- Paragraph Count -->
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper">
+                        <i data-lucide="layers"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-label">Paragraphs</span>
+                        <span id="paragraph-count" class="stat-value">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Extra stats (Reading time, etc.) -->
+            <section class="reading-estimation">
+                <div class="reading-time-wrapper">
+                    <i data-lucide="timer" class="timer-icon"></i>
+                    <span>Estimated Reading Time: <strong><span id="reading-time">0</span> min</strong></span>
+                </div>
+            </section>
+        </main>
+
+        <!-- Toast Notification (for copy clipboard) -->
+        <div id="toast" class="toast hidden">
+            <i data-lucide="check-circle-2" class="toast-icon"></i>
+            <span id="toast-message">Text copied to clipboard!</span>
+        </div>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-cta">
+                <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer" class="cta-btn">
+                    <span>Built for Digital Heroes</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+            <div class="developer-info">
+                <p class="dev-name">TirzahSmilee</p>
+                <a href="mailto:smileetirzahkothuru@gmail.com" class="dev-email">smileetirzahkothuru@gmail.com</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Lucide icon initialization -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
